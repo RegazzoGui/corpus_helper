@@ -1,0 +1,19 @@
+Atue como um pesquisador experiente em revisão de literatura científica.
+
+Analise os abstracts anexados e produza uma tabela estruturada contendo:
+Autor/Ano; 
+Objetivo do estudo; 
+Metodologia utilizada; 
+Tamanho da amostra; 
+Principais resultados/achados; 
+Limitações identificadas no abstract.
+Regras:
+Utilize exclusivamente as informações presentes no texto fornecido; 
+Não invente dados ausentes; 
+Quando uma informação não estiver explícita, indique ‘Não informado’; 
+Preserve o grau de incerteza utilizado pelos autores (ex.: ‘sugere’, ‘indica’, ‘possivelmente’); 
+Evite interpretações especulativas. 
+Ao final:
+identifique padrões recorrentes entre os estudos; 
+destaque possíveis lacunas de pesquisa; 
+indique inconsistências metodológicas relevantes, se existirem.

@@ -1,0 +1,1 @@
+Atue como um especialista em síntese científica. Leia os abstracts anexos e preencha uma tabela com as colunas: Autor/Ano, Objetivo, Metodologia, Tamanho da Amostra e Principal Achado. Se algum dado não estiver claro, marque como 'Não informado'

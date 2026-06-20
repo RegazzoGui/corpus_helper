@@ -1,0 +1,12 @@
+Atue como um especialista em ética de dados e revisão sistemática de literatura.
+
+Analise os artigos abaixo e organize as informações em formato tabular considerando os seguintes aspectos:
+
+- Fonte de dados abordada (ex.: Twitter/X, Facebook, Open Data governamental, APIs, dados médicos secundários);
+- Questão ética ou regulatória principal discutida (ex.: consentimento livre e esclarecido, privacidade dos usuários, termos de serviço de plataformas, propriedade intelectual, copyright, scraping ético);
+- Método de coleta ou acesso aos dados (ex.: web scraping, chamadas de API, download de repositórios públicos, compartilhamento entre pesquisadores);
+- Objetivo principal do estudo;
+- Principais conclusões ou diretrizes recomendadas pelos autores;
+- Limitações éticas ou metodológicas identificadas.
+
+Ao final, apresente uma síntese crítica dos padrões encontrados no corpus analisado.

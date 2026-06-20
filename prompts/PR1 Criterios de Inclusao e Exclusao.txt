@@ -1,0 +1,28 @@
+Atue como um especialista em revisão sistemática da literatura e ética de dados/pesquisa em ambientes digitais.
+
+Analise os artigos apresentados abaixo considerando os seguintes critérios de inclusão e exclusão para a validação do corpus:
+
+CRITÉRIOS DE INCLUSÃO:
+- Artigos que discutam questões éticas, considerações éticas, dilemas éticos ou diretrizes de ética em pesquisa (ex.: privacidade, consentimento, termos de serviço, propriedade intelectual, anonimização, vigilância);
+- Estudos aplicados ao compartilhamento, reuso ou extração de dados em ambientes digitais (ex.: open data, reuso de dados secundários, compartilhamento de dados de pesquisa, web scraping/scraping de dados, extração de dados via APIs);
+- Estudos focados no uso científico ou comercial de dados de mídias sociais, dados de plataformas online, dados de rastros digitais ou conteúdo gerado por usuários;
+- Estudos publicados entre 2020 e 2025;
+- Artigos completos com abstract disponível.
+
+CRITÉRIOS DE EXCLUSÃO:
+- Estudos de ética geral, bioética ou ética médica sem qualquer relação com dados digitais, mídias sociais, scraping, APIs ou reuso de dados secundários;
+- Artigos exclusivamente técnicos sobre APIs, desenvolvimento de scrapers ou ferramentas de compartilhamento de dados sem nenhuma discussão analítica sobre aspectos éticos, privacidade ou regulação;
+- Estudos cujo foco principal ou tema central seja o desenvolvimento, treinamento, validação, aplicação ou ética de Inteligência Artificial (IA), aprendizado de máquina (machine learning), aprendizado profundo (deep learning), redes neurais, grandes modelos de linguagem (LLMs), modelos generativos, visão computacional ou processamento de linguagem natural, mesmo que utilizem dados de scraping ou dados públicos como dados de entrada;
+- Artigos duplicados ou preprints redundantes;
+- Textos opinativos muito curtos, resenhas ou editoriais sem fundamentação metodológica clara.
+
+Para cada artigo, apresente um quadro contendo:
+1. Título do artigo;
+2. Decisão (Inclusão ou Exclusão);
+3. Critérios utilizados para a decisão;
+4. Justificativa resumida baseada no texto.
+
+Ao final:
+- Informe quantos artigos foram incluídos e excluídos;
+- Identifique possíveis dúvidas metodológicas ou artigos limítrofes;
+- Apresente observações críticas sobre o corpus analisado.
